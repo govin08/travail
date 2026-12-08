@@ -1,4 +1,2 @@
-The Cherry Orchard
-chekhov
-
 + 사모바르 232
+* 나는 자유로운 인간이오. 257
