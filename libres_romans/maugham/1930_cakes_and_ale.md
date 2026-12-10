@@ -1,3 +1,5 @@
+「케이크와 맥주」
+
 원문 :
 - https://gutenberg.ca/ebooks/maughamws-cakesandale/maughamws-cakesandale-00-e.html : 민음사 판본과 다른 부분 존재
 - https://archive.org/details/in.ernet.dli.2015.507685 : 민음사 판본과 일치하는 것으로 보임
