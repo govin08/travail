@@ -3087,10 +3087,10 @@ Il est 8 heures
 - par hasard : 혹시, 우연히
 
 # 12. Les Produits Alimentaires Les Commerces
-## page cinquante-quartre
-- On peut acheter des légumes et des fruits frais chez le machand de fruits et légumes.
+## page soixante-quatre
+- On peut acheter des légumes et des fruits frais chez le machande de fruits et légumes.
 ### Quelques Légumes
-버섯, 꽃양배추, 양파, 감자, 파
+버섯, 콜리플라워, 양파, 감자, 파
 - un champignon
 - un chou-fleur
 - un oignon
@@ -3105,7 +3105,7 @@ Il est 8 heures
 - l'ail
 
 당근, 고추, 오이, 라디(무), 토마토, 샐러드
-- une carrotte
+- une carotte
 - un poivron
 - un concombre
 - un radis
@@ -3155,3 +3155,127 @@ On mange les légumes crus (comme par exemple les radis, les concombres ...) ou,
 2. De quel(s) objet(s) a-t-on besoin pour
 - (1) allumer une bougie?
   - des allumettes ou un b
+
+## page soixante-quatre
+
+### Le Poisson
+
+On achète le poisson et les fruits de mer chez le poissonnier (= à la poissonnerie).
+
+연어, 가자미, 정어리, 참치
+- le saumon
+- la sole
+- la sardine
+- le thon
+
+- Est-ce que vous pouvez préparer le poisson ?
+- Oui, madame. J'enlève la tête et les arêtes ?
+
+### Les Fruits de Mer
+des coquillages (= moules, huîtres) 조개류
+- un crabe 게
+- une moule 홍합
+- une coquille Saint-Jacques 가리비
+- une huître 굴
+- une crevette 새우
+
+### La Viande
+On achète la viande chez le boucher (à la boucherie) ; pour la viande de porc, plus particulièrement, on va chez le charcutier (à la charcuterie). Si on ne mange pas de viande, on est végétarien(ne).
+
+le porc 돼지고기
+- une côtelette 갈비 한 대(뼈 붙은 갈빗살)
+- du jambon 햄
+- un saucisson 말린 소시지(살라미 종류)
+- une saucisse 소시지
+
+le bœuf 소고기
+- une entrecôte 꽃등심
+- un filet 안심
+
+l'agneau 양고기
+- une côtelette 갈비 한 대(뼈 붙은 갈빗살)
+- un gigot 양 다리(넓적다리 통째)
+
+le veau 송아지고기
+- une escalope (= une tranche) 얇게 저민 고기.
+- un rôti 오븐에 굽는 덩어리 고기
+
+la volaille 가금류
+- un poulet 닭고기
+- un canard 오리고기
+- une dinde (une aile - une cuisse) 칠면조 (날개 - 다리)
+
+Remarque : "La charcuterie", c'est aussi le nom des saucisses, saucissons, pâtés à base de porc.
+Dans un bistrot, on peut commander une "assiette de charcuterie".
+
+### voca
+- préparer : vt. (생선을) 손질하다
+- enlever : vt. 제거하다, 빼다
+- arête : nf. 생선 가시
+- charcutier : nm. 가공품 상인
+- charcuterie : nf. 가공품 가게, 가공육
+
+## page soixante-sept : exercices
+1. Éliminez l'intrus.
+- (1) saumon / _saucisse_ / sardine | 연어 / 소시지 / 정어리
+- (2) moule / huître / _sole_ | 홍합 / 굴 / 가자미
+- (3) _boeuf_ / dinde /  canard | 소고기 / 칠면조 / 오리
+- (4) entrecôte / _saucisse_ / filet | 꽃등심 / 소시지 / 안심
+- (5) aile / _arête_ / cuisse | 날개 / 가시 / 다리
+- (6) coquille Saint-Jacques / _escalope_ / moule | 가리비 / 얇게 저민 고기 / 홍합
+- (7) jambon / saucisson / _canard_  | 햄 / 소시지 / 오리
+
+2. Choisissez la réponse correcte.
+- (1) Vous mangez des fruits de mer ?
+  - a. Oui, des crevettes
+- (2) Vous aimez la charcuterie ?
+  - b. Oui, surtout le saucisson.
+- (3) Vous pouvez préparer le poisson ?
+  - a. Oui, j'enlève les arêtes.
+- (4) Vous aimez la volaille ?
+  - b. Non, je préfère le poisson.
+- (5) Quel poisson est-ce que vous préférez ?
+  - a. La sole et le saumon.
+- (6) Vous mangez de la viande ?
+  - b. Non, je mange du poisson.
+
+3. Complétez le tableau suivant.
+
+légumes
+- une aubergine 가지
+- un poireau 대파
+- des champignons 버섯
+- des épinards 시금치
+- un chou-fleur 콜리플라워
+- des radis 무
+- un poivron 피망
+
+fruits
+- un pamplemousse 자몽
+- un melon 멜론
+- du raisin 포도
+- une poire 배
+- des fraises 딸기
+- une pêche 복숭아
+- un ananas 파인애플
+
+poisson-fruits de mer
+- des huîtres 굴
+- des crevettes 새우
+- une sole 가자미
+- un saumon 연어
+- des moules 홍합
+- une sardine 정어리
+- un crabe 게
+
+viande
+- du jambon 햄
+- un rôti 로스트 (구이용 덩어리 고기)
+- un poulet 닭고기
+- un saucisson 말린 소시지
+- une entrecôte 꽃등심
+- une escalope 얇게 저민 고기 (송아지)
+- un gigot 양 다리
+
+### voca
+- surtout : 무엇보다도, 특별히
