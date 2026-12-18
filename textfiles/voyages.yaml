@@ -39,6 +39,13 @@ voayges:
     foods : ['다원한식뷔페']
     sites : ['유촌동 성당', '광주학생독립운동기념회관도서관']
     books : ['달과 6펜스', '황야의 이리', '픽션들']
+  - region: '경상북도 구미시'
+    when : '2025-10'
+    lodging : '상모동 숙소 / 에어비앤비'
+    foods : ['한채쭈꾸미', '교촌치킨', '쿠우쿠우']
+    sites : ['불명']
+    cafes : ['에이바우트 커피', '공차 구미상모점']
+    books : ['불명']
 
   voyages_avec_jy:
   - region: "경기도 화성시 제부도"
@@ -74,6 +81,13 @@ voayges:
     when : '불명'
     lodging : '구 두린벨쉼팡, 현 두린벨(제주 서귀포시 안덕면 서광서문로 61)'
     sites : ['한라산(취소)']
+  - region: '충청남도 태안'
+    when : '2026-08'
+    lodging : '학암포 숙소 / 에어비앤비'
+    foods : ['불명']
+    sites : ['불명']
+    cafes : ['나문재']
+    books : ['불명']
 
   seminaires_ku:
   - region: "경기도 양평군"
@@ -104,13 +118,6 @@ voayges:
     lodging : '부산 해운대구 해운대해변로298번길 24 팔레드시즈'
     foods : ['금수복국 해운대본점']
     sites : ['달맞이길']
-  - region: ''
-    when : ''
-    lodging : '/ 에어비앤비'
-    foods : []
-    sites : []
-    cafes : []
-    books : []
   # a template
   # - region: ''
   #   when : ''
