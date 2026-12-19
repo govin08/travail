@@ -12,7 +12,7 @@
  - ms office
  - 한컴오피스
 (4) 소프트웨어
- - adobe acrobat reader
+ - adobe acrobat reader 또는 sumatrapdf
  - 반디집
  - 카카오톡
  - (선택) imageglass
