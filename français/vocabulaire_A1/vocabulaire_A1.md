@@ -3156,7 +3156,7 @@ On mange les légumes crus (comme par exemple les radis, les concombres ...) ou,
 - (1) allumer une bougie?
   - des allumettes ou un b
 
-## page soixante-quatre
+## page soixante-six
 
 ### Le Poisson
 
@@ -3279,3 +3279,119 @@ viande
 
 ### voca
 - surtout : 무엇보다도, 특별히
+
+## page soixante-huit
+
+### Les Produits Laitiers
+
+#### Les fromages
+
+On achète du bon fromage chez un fromager (= à la fromagerie).
+
+On dit qu'il y a 365 sortes de fromages en France !
+
+Quelques fromages: le camembert, le roquefort, le brie, le fromage de chèvre ...
+
+#### La crèmerie
+
+우유, 버터, 요거트, 생크림, 달걀
+- le lait
+- le beurre
+- le yaourt
+- la crème fraîche
+- les oeufs
+
+Remarque: Un produit "fermier" est généralement de meilleure qualité: "camembert fermier", "oeufs fermiers".
+
+### Les Produits de Base
+
+On peut acheter ces produits dans une épicerie (= un petit supermarché, 식료품점)
+
+- la farine 밀가루
+- le sucre (en poudre, en morceaux) 설탕
+- les pâtes (les spaghetti, les macaroni) 파스타
+- le riz 쌀
+- les légumes secs (les lentilles, les pois chiches) 말린 콩
+- une boîte de conserve 통조림
+- la confiture (d'oranges, de fraise) 잼
+
+Remarque: Les Français apprécient de plus en plus les produits "biologiques" (=naturels, 유기농의).
+
+### Les Condiments
+
+- l'huile (d'olive, de tournesol) 기름 (올리브, 해바라기)
+- le vinaigre 식초
+- le sel 소금
+- la moutarde 머스타드
+- le poivre 후추
+- la sauce tomate 토마토 소스
+- la mayonnaise 마요네즈
+- les cornichons 피클
+
+Remarque gastronomique: Si on mélange de l'huile, du vinaigre, du sel et du poivre, on obtient une vinaigrette(비네그레트 소스, 프렌치 드레싱), que l'on met dans la salade verte. On peut aussi ajouter des fines herbes (basilic바질, estragon타라곤, persil파슬리 ...) ou des herbes de Provence (thym타임(백리향 속의 식물), romarin로즈마리, lavande라벤더 ...).
+
+### voca
+- laitier : n. 우유장수, a. 우유의
+- fromager : n. 치즈 가게 주인
+- fromagerie : n. 치즈 가게
+- sorte : nf. 종류, 부류, 범주
+- roquefort : nm. (남프랑스) 양젖으로 만든 치즈
+- brie : nm. 브리, 브리산 치즈
+- chèvre : nf. 염소, nm. 염소 치즈
+- fermier : a. 농장의
+- de plus en plus : 점점 더
+- gastronomique : a. 식도락의, 미식법의
+- fines herbes : 잘게 다진 생 허브
+- herbes de Provence : 프로방스 허브
+
+## page soixante-neuf : exercices
+1. Vous préparez un plat ou un dessert pour les personnes suivantes.
+Quels ingrédients pensez-vous acheter ?
+- (1) Flore déteste la viande et adore le poisson.
+  - Un beau filet de saumon ou de sole(가자미).
+- (2) Sonia aime beaucoup la cuisine italienne.
+  - Des pâtes, bien sûr, avec des tomates fraîches, de l'ail et du basilic.
+- (3) Bastien est allergique aux poissons et fruits de mer et il n'aime pas les légumes verts.
+  - De la viande s'il aime ça ou alors des pommes de terre pour faire un gratin.
+- (4) Alex est végétarien.
+  - Des légumes pour faire une ratatouille (oignons, courgettes, aubergines, tomates, poivrons피망) et des oeufs.
+- (5) Mathilde est au régime다이어트, elle ne mange pas de sucre ni de gras지방.
+  - Une belle salade de fruits (fraises, pommes, bananes, poires, kiwi)
+- (6) Sarah adore la pâtisserie, salée짭짤한 ou sucrée.
+  - Les ingrédients pour une tarte aux pommes (de la farine, du beurre, du sucre, des pommes)
+- (7) Romain est très gourmand식도락을 즐기는, 미식의, il aime tout !
+  - Un plateau쟁반 de fruits de mer (huîtres, coquillages, crabes).
+
+2. Vrai ou faux?
+- (1) La vinaigrette est faite avec du lait. : F
+- (2) Le camembert est un fromage. : V
+- (3) Le sucre existe en morceaux. : V
+- (4) Le poivron피망 est un condiment양념. : F
+- (5) Il existe beaucoup de sortes de fromages. : V
+- (6) On peut trouver du bon fromage fermier dans un supermarché : F
+- (7) Les lentilles sont des légumes secs : V
+- (8) Le basilic est une herbe : V
+
+3. Choisissez une ou deux réponses correctes, selon le cas 경우에 따라.
+- (1) Vous aimez le fromage ?
+  - b. Non, sauf le camembert
+  - c. Oui, j'aime le roquefort.
+- (2) Vous mangez des légumes?
+  - a. Oui, des poivrons.
+  - c. Oui, des poireaux.
+- (3) Qu'y a-t-il, dans cette salade de fruits ?
+  - b. Des pommes, des poires, des oranges.
+- (4) Qu'est-ce que tu achètes, chez le fromager ?
+  - a. Du camembert, du roquefort, du brie.
+  - c. Du roquefort, du fromage de chèvre.
+- (5) Qu'est-ce qu'il y a dans la vinaigrette ?
+  - c. Du sel, du poivre, de l'huile, du vinaigre.
+- (6) Je vais au supermarché pour acheter :
+  - b. Du sel et de l'huile.
+  - c. Du sucre et des pâtes.
+
+### voca
+- gratin : nm. 눌어붙은 음식, 누룽지, 그라탱
+- ratatouille : nf. 라타투유 (야채, 호박, 토마토, 양파 따위를 섞어 삶은 요리)
+- sauf : ~를 제외하고
+- poivron / poivre / poireau : 피망 / 후추 / 파
