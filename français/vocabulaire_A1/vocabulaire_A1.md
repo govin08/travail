@@ -3439,7 +3439,7 @@ On peut acheter du vin et des alcools dans un supermarché, mais aussi chez un m
 - de camomille
 - de verveine마편초
 
-## page soixante et onze
+## page soixante et onze : exercices
 
 1. Éliminez l'intrus.
 - (1) baguette / _pain aux raisins_ / pain de campagne
@@ -3464,3 +3464,77 @@ Tu connais la recette du quatre-quarts ? -  밀가루·버터·설탕·계란을
 - Avec un bon vin rouge : une entrecôte, une côtelette d'agneau, un camembert.
 - Avec un bon vin blanc : une sole, des coquilles Saint-Jacques
 - Avec un café : du pain et du beurre, un gâteau au chocolat, un croissant
+
+# 13. Faire Les Courses
+
+## page soixante-douze
+
+On va au supermarché ou au marché pour acheter différents produits : on fait les courses.
+On a la liste des courses à la main.
+
+### Je Voudrais ...
+- un morceau de fromage
+- une tranche de jambon (fine얇은 ≠ épaisse두꺼운)
+- une barquette팩 de fraises
+- une botte단 de radis
+- un sac de pommes de terre
+- un paquet de biscuits
+- un tube de mayonnaise
+- un pot de miel
+- une tablette판 de chocolat
+- une boîte de petits pois
+- une bouteille d'huile
+
+### La Quantité
+- un kilo (1000g) de carottes
+- une livre (500g) de haricots verts
+- une demi-livre (250g) de beurre
+- un litre de lait
+- un demi-litre d'huile
+- la moitié(½) de la tarte
+- une dizaine(environ 10) de pommes
+- une douzaine d'oeufs
+- un peu plus de ≠ un peu moins de
+
+## page soixante-treize : exercices
+
+1. Choisissez le terme qui convient
+- un morceau de gâteau.
+- une tranche de saucisson.
+- une boîte de sauce tomate.
+- un pot de moutarde.
+- un paquet팩 de café.
+- une tablette de chocolat.
+
+2. Complétez par les produits suivants et ajoutez "de"ou "d'".
+Plusieurs solutions sont parfois possibles.
+- un kilo de tomates
+- un litre de lait
+- une douzaine d'oeufs
+- un litre d'eau
+- un kilo de pommes de terre
+- un pot de yaourt
+- une barquette de fraises
+- un litre de jus d'orange
+- un kilo d'abricots
+- une bouteille d'huile
+- une bouteille de vin
+- un pot de crème fraîche
+- un kilo de pommes
+- une barquette de framboises
+
+3. Choisissez la bonne réponse.
+- Vous voulez des fraises ? | Oui, une barquette.
+- Je voudrais du jambon, s'il vous plaît. | Oui, combien de tranches ?
+- Je cherche de l'eau minérale. | Oui, les bouteilles sont là.
+- Je voudrais des pommes, s'il vous plaît. | Oui, madame. Un kilo ?
+- Vous voulez du miel ? | Oui, un pot, s'il vous plaît.
+- Je voudrais des radis, s'il vous plaît. | Oui, une botte ?
+
+4. Complétez.
+- Zut! J'ai cassé un pot de confiture !
+- Elle a acheté deux bouteilles de vin blanc pour le dîner.
+- J'ai faim ! Je vais acheter un paquet de biscuits.
+- Tu veux un petit morceau de fromage ?
+- Il y a un paquet de café dans le réfrigérateur.
+- Je voudrais quatre tranches fines de jambon de Bayonne.
