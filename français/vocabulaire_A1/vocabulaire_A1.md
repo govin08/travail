@@ -3395,3 +3395,72 @@ Quels ingrédients pensez-vous acheter ?
 - ratatouille : nf. 라타투유 (야채, 호박, 토마토, 양파 따위를 섞어 삶은 요리)
 - sauf : ~를 제외하고
 - poivron / poivre / poireau : 피망 / 후추 / 파
+
+## page soixante-dix
+
+### Le Pain, La Pâtisserie, Les Sucreries
+
+Pour acheter du pain, on va chez le boulanger (= à la boulangerie), et pour acheter des gâteaux, on va chez le pâtissier (= à la pâtisserie).
+Voici quelques spécialités françaises.
+- une baguette
+- un pain de campagne
+- un croissant
+- un pain aux raisins
+- un pain au chocolat
+- une tarte aux pommes
+- une tarte au citron
+- un gâteau au chocolat
+- un éclair au café ? - éclair는 번개라는 뜻이지만 에끌레르라는 과자가 있음.
+- un millefeuille
+- des bonbons
+- des glaces (à la vanille, au chocolat, à la fraise)
+- des sorbets (au citron, à la framboise) - 셔벗, 과일 과육이나 즙에 물과 설탕을 넣어 얼린 것.
+
+Remarque: Pour la plupart대개 des commerces상업, on peut utiliser indifféremment - 구별없이, 아무렇게나 - le nom de la *boutique* ("la boucherie", "la pâtisserie") ou le nom de la *profession* ("le boucher", "le pâtissier"). Attention à la préposition ! "Je vais à la boulangerie" = "Je vais chez le boulanger".
+
+### Les Boissons
+
+#### Le vin et les alcools
+
+On peut acheter du vin et des alcools dans un supermarché, mais aussi chez un marchand de vin.
+- le vin (rouge, blanc, rosé) et le champagne
+- la bière
+- le cidre능금주 (boisson pétillante à base de pomme, légèrement가볍게 alcoolisée)
+- les apéritifs : le muscat사향포도주, le porto포트와인, le pastis - 아니스 향료를 넣은 술, le whisky
+- les digestifs - 식후에 마시는 술 : le cognac, l'armagnac아르마냑
+
+#### Les boissons sans alcool
+- l'eau minérale 생수 (gazeuse탄산수 ≠ plate)
+- le jus de fruit : le jus de pomme, d'orange, de raisin ...
+- le café
+- le thé
+- le chocolat chaud
+- une infusion우려내기 de menthe박하
+- de camomille
+- de verveine마편초
+
+## page soixante et onze
+
+1. Éliminez l'intrus.
+- (1) baguette / _pain aux raisins_ / pain de campagne
+- (2) éclair / _sorbet_ / millefeuille
+- (3) _cidre_ / vin / champagne
+- (4) café / _jus de pomme_ / thé
+- (5) croissant / pain au chocolat / _tarte aux fraises_
+- (6) muscat / _cognac_ / pastis
+- (7) _bonbon_ / glace / sorbet
+
+2. Choisissez le mot correct.
+
+Tu connais la recette du quatre-quarts ? -  밀가루·버터·설탕·계란을 같은 분량으로 섞어 만든 케이크
+- C'est le gâteau le plus facile à faire !
+- Tu dois mélanger du sucre,
+- de la farine,
+- du beurre,
+- et quatre oeufs.
+- N'oublie pas d'ajouter un petit peu de sel.
+
+3. Connaissez-vous les traditions françaises ? Choisissez les plats qui conviennent - 맞다 어울리다.
+- Avec un bon vin rouge : une entrecôte, une côtelette d'agneau, un camembert.
+- Avec un bon vin blanc : une sole, des coquilles Saint-Jacques
+- Avec un café : du pain et du beurre, un gâteau au chocolat, un croissant
