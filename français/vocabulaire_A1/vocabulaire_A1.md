@@ -3532,7 +3532,7 @@ Plusieurs solutions sont parfois possibles.
 - Je voudrais des radis, s'il vous plaît. | Oui, une botte ?
 
 4. Complétez.
-- Zut! J'ai cassé un pot de confiture !
+- Zut ! J'ai cassé un pot de confiture !
 - Elle a acheté deux bouteilles de vin blanc pour le dîner.
 - J'ai faim ! Je vais acheter un paquet de biscuits.
 - Tu veux un petit morceau de fromage ?
