@@ -3615,3 +3615,85 @@ Chez le fromager :
   - Je voudrais quatre bananes et un kilo de poires, s'il vous plaît.
 - Les pommes de terre sont à combien ?
   - Les pommes de terre sont à 1,40 € le kilo
+
+# 14. La Cuisine - Les Repas
+
+## page soixante-seize
+
+Pierre aime faire la cuisine : c'est un très bon cuisinier.
+Il fait (=prépare) un bon plat.
+Il cherche une recette dans un livre de cuisine.
+*J'ai fait une tarte aux pommes hier soir.*
+*J'ai préparé un poulet à la moutarde.*
+
+Brice est cuisinier professionnel, il est chef dans un restaurant.
+
+### Quelques Ustensiles De Cuisine
+
+- une casserole 냄비
+- une poêle 팬
+- un moule à tarte 타르트 틀
+- une cocotte et son couvercle 스튜냄비와 덮개
+- un plat 그릇
+- un moule à gâteau 케이크 틀
+- un saladier 샐러드 볼
+
+### La Table
+
+Avant de manger, Isabelle met la table.
+- un bouchon 마개
+- une bouteille 병
+- une carafe d'eau 물 한 병
+- un cendrier 재떨이
+- une serviette 냅킨
+- une fourchette 포크
+- un couteau 나이프
+- une cuillère 수저
+- un verre 유리잔
+- un tire-bouchon 병따개
+- une assiette 접시
+- une nappe 식탁보
+
+### Le Petit Déjeuner
+
+- un bol de café, de lait
+- une tasse 잔
+- de la confiture
+- la cafetière 커피포트
+- une tartine 버터를 바른 빵조각
+- du beurre
+- la théière 찻주전자
+- la passoire여과기 à thé 차 거르는 기구
+
+Remarque : Les Français utilisent le bol, à la maison, pour boire (du café, du lait, du chocolat chaud) et non pour manger.
+
+## page soixante-dix-sept
+
+1. Complétez les mots croisé십자형의 suivants.
+
+2. Parmi(~중에) les objets suivants, identifiez ceux(→celui) qu'on pose sur la table d'un beau dîner.
+- un verre
+- une bouteille de vin
+- un couteau
+- une assiette
+- une fourchette
+
+3. De quel objet parle-t-on ?
+- Je la pose sur la table, elle est en tissu직물 blanc ou de couleur. | une nappe
+- Il me permet d'ouvrir la bouteille de vin. | un tire-bouchon
+- Je la prends pour faire une omelette. | une poêle
+- Les Français mettent dans cet objet le lait, le café, le chocolat chaud ... | un bol
+- J'utilise cet objet pour faire une tarte aux pommes, par exemple. | un moule
+- Elle est en verre et elle contient de l'eau. | une carafe
+- Je mets la salade dans cet objet. | un saladier
+- C'est l'objet destiné au thé | une théière
+
+4. Associez une personne et l'objet qu'elle cherche.
+- Claire cherche une bonne recette. | d. un livre de cuisine
+- François voudrait boire du lait chaud. | e. un bol
+- Béatrice boit de l'eau. | h. un verre
+- Michel veut ouvrir une bouteille de vin | g. un tire-bouchon
+- Anne prépare le thé. | f. une théière
+- Lise fait un gâteau au chocolat. | c. un moule
+- Christian prépare la salade. | a. un saladier
+- Naïma fait cuire des légumes. | b. une casserole
