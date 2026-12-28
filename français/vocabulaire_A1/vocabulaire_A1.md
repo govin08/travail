@@ -3538,3 +3538,39 @@ Plusieurs solutions sont parfois possibles.
 - Tu veux un petit morceau de fromage ?
 - Il y a un paquet de café dans le réfrigérateur.
 - Je voudrais quatre tranches fines de jambon de Bayonne.
+
+## page soixante-quatorze
+
+### Demander Et Commenter Le Prix
+- C'est combien ? (pour un seul objet)
+- Ça fait combien ? (pour un total)
+- Quel est le prix de ... ?
+- Est-ce que vous pouvez me dire le prix de ... ?
+- (Le jambon) est à combien ?
+- (Les tomates) sont à combien ?
+- Je vous dois combien ? (quand on paye un service, une personne)
+  - 여기서 dois는 ~에게 빚지다, 갚아야 하다 라는 뜻의 본동사. 조동사가 아님.
+- Le kilo de cerises à 7 €, c'est un peu cher ! (≠ bon marché)
+
+### Dans Une Grande Surface = Dans Un Grand Supermarché
+- À l'entrée du magasin, le client prend un chariot카트 ou un panier바구니.
+- Il va dans les différents rayons : le rayon boucherie, le rayon fromages.
+- Quand il a fait ses achats구입(→ 사다), il va à la caisse상자(→ 계산대) pour payer.
+- Le client peut demander une livraison배달 à domicile주거지 : un employé du supermarché vient chez le client pour lui livrer배달하다(=apporter) ses achats구입품.
+
+### Au Marché
+
+Les villes et les villages de France ont généralement un joli marché, à l'extérieur ou sous une halle시장건물.
+On peut y acheter des produits frais.
+
+Chez le marchand de fruits et légumes :
+- Madame, vous désirez ?
+- Donnez-moi deux poivrons피망 rouges et un kilo d'oignons, s'il vous plaît.
+- Voilà, madame. Et avec ceci ?
+- C'est tout, merci !
+
+Chez le fromager :
+- Monsieur ?
+- Je voudrais un beau morceau de cantal(칸탈 지방의 치즈), s'il vous plaît.
+- Bien sûr, monsieur. Ça va, comme ça ? (이만하면 될까요?)
+- Non, un peu plus, s'il vous plaît !
