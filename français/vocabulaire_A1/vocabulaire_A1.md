@@ -3667,9 +3667,9 @@ Avant de manger, Isabelle met la table.
 
 Remarque : Les Français utilisent le bol, à la maison, pour boire (du café, du lait, du chocolat chaud) et non pour manger.
 
-## page soixante-dix-sept
+## page soixante-dix-sept : exercices
 
-1. Complétez les mots croisé십자형의 suivants.
+1. Complétez les mots croisés십자형의 suivants.
 
 2. Parmi(~중에) les objets suivants, identifiez ceux(→celui) qu'on pose sur la table d'un beau dîner.
 - un verre
