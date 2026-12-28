@@ -3574,3 +3574,44 @@ Chez le fromager :
 - Je voudrais un beau morceau de cantal(칸탈 지방의 치즈), s'il vous plaît.
 - Bien sûr, monsieur. Ça va, comme ça ? (이만하면 될까요?)
 - Non, un peu plus, s'il vous plaît !
+
+## page soixante-quinze : exercices
+
+1. Dans une grande surface. Vrai ou faux?
+- On peut mettre ses achats dans un chariot. | V
+- L'employé paye à la caisse. | F
+- On peut demander une livraison à domicile. | V
+- Pour acheter des bananes, je cherche le rayon "fruits" | V
+- On met le client dans un panier. | F
+- Une grande surface est un grand supermarché | V
+
+2. Complétez chaque dialogue par les expressions suivantes.
+
+(1)
+- Monsieur, vous désirez ?
+- Je voudrais quatre pommes et une demi-livre de fraises, s'il vous plaît.
+- Voilà, monsieur. Et avec ceci ?
+- Les cerises sont à combien ?
+- 4,10 € le kilo, monsieur.
+- Alors, un kilo, s'il vous plaît. Ça fait combien ?
+- 9,20 €, monsieur.
+
+(2)
+- Madame ?
+- Je voudrais quatre tranches de jambon blanc, s'il vous plaît.
+- Oui, madame. Fines ou épaisses ?
+- Bien fines. (→ 아주 얇게요)
+- Et avec ceci ?
+- Un petit morceau de pâté파테 de canard(→ 오리 파테).
+
+3. Trouvez la question.
+- Ça fait combien ?
+  - 10,10 € au total, madame.
+- Ça va, comme ça ?
+  - Un peu moins, s'il vous plaît.
+- Et avec ceci ?
+  - C'est tout, merci.
+- Monsieur, vous désirez ?
+  - Je voudrais quatre bananes et un kilo de poires, s'il vous plaît.
+- Les pommes de terre sont à combien ?
+  - Les pommes de terre sont à 1,40 € le kilo
