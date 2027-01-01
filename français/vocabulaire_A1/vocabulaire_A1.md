@@ -3697,3 +3697,64 @@ Remarque : Les Français utilisent le bol, à la maison, pour boire (du café, d
 - Lise fait un gâteau au chocolat. | c. un moule
 - Christian prépare la salade. | a. un saladier
 - Naïma fait cuire des légumes. | b. une casserole
+
+## page soixante-dix-huit
+
+### Bon Appétit !
+
+Quand on a faim, on mange ; quand on a soif, on boit un verre d'eau, de vin...
+
+Il y a, en général, trois repas : le matin, les Français prennent le petit déjeuner ; à midi, ils déjeunent, le soir, ils dînent.
+Vers 16 heures, c'est l'heure du goûter간식 : les enfants mangent un petit gâteau et boivent un jus de fruit, par exemple.
+
+Remarque grammaticale : Notez qu'il existe trois noms : "le petit déjeuner", "le déjeuner", "le dîner", et deux verbes : "déjeuner", "dîner".
+
+### Au Restaurant
+
+Un repas au restaurant est généralement composé d'une entrée, d'un plat principal et d'un fromage ou un dessert.
+- Monsieur, vous avez choisi ?
+- Oui, je voudrais un menu à 28 €, s'il vous plaît.
+- Oui, monsieur. Qu'est-ce que vous prenez, comme entrée ?
+- C'est quoi, la salade gourmande(맛있는, 호사스러운) ?
+- C'est une salade verte, avec des haricots verts, du foie gras(푸아그라), des petites tomates. C'est délicieux !
+- D'accord, une salade gourmande, alors.
+- Et comme plat ?
+- Un canard à l'orange. Comme dessert, je vais prendre la crème brûlée.
+- Et comme boisson ?
+- Une demi-bouteille de côtes-du-rhône rouge(론 강 유역에서 나는 레드와인), s'il vous plaît.
+
+(Une heure plus tard)
+- Un café et l'addition, s'il vous plaît !
+
+## page soixante-dix-neuf : exercices
+
+1. Vrai ou faux ?
+- Il a faim, alors il boit un café. | F
+- Le goûter est un petit repas de l'après-midi. | V
+- Un bon repas est composé d'une entrée, d'un plat et d'une sortie. | F
+- Le petit déjeuner a lieu à midi. | F
+- On peut choisir un menu au restaurant. | V
+
+<!-- 2. Connaissez-vous un peu la cuisine française ?
+Dans la carte ci-contre, choisissez une ou plusieurs spécialités pour les personnes suivantes. -->
+
+3. Remettez le dialogue suivant dans l'ordre.
+
+- e. Madame, vous avez choisi ?
+- d. Oui, je vais prendre un menu à 11 €.
+- g. Qu'est-ce que vous prenez comme entrée ?
+- j. Une soupe à l'oignon.
+- i. Comme plat ?
+- b. Un boeuf bourguignon (부르고뉴식 소고기 와인 찜).
+- a. Et comme dessert ?
+- f. Une glace à la fraise.
+- c. Vous désirez boire quelque chose ?
+- h. De l'eau minérale, simplement.
+
+4. Choisissez deux réponses possibles.
+- Il mange dans une assiette / un bon restaurant.
+- Elle prend un menu / une salade.
+- Je prépare un plat / un canard à l'orange.
+- Il met de l'eau dans un verre / une carafe.
+- Elle fait / prépare une crème brûlée.
+- Il fait la cuisine / un soufflé.
